@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Sun Ray Foundation</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <nav class="navbar">
+
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <img src="images/srf_logo.jpeg" alt="Sun Ray Foundation">
+            <span>Sun Ray Foundation</span>
+        </a>
+
+        <!-- Hamburger Menu (Mobile Only) -->
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="mission.html">Mission & Vision</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="donate.html" class="donate-btn">Donate</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+
+<!-- ================= INTRO ================= -->
+<section class="about">
+    <h2>About Sun Ray Foundation</h2>
+    <p>
+        Sun Ray Foundation is a humanitarian organization committed to improving
+        the lives of vulnerable populations affected by poverty, conflict, and
+        social inequality.
+    </p>
+</section>
+
+<!-- ================= ABOUT CARDS ================= -->
+<section class="highlights vertical-layout services-layout">
+
+    <div class="card">
+        <i class="fas fa-hands-helping icon"></i>
+        <h3>Who We Are</h3>
+        <p>
+            Sun Ray Foundation was established to respond to humanitarian and
+            development challenges faced by women, children, and displaced
+            communities with limited access to basic services.
+        </p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-people-group icon"></i>
+        <h3>How We Work</h3>
+        <p>
+            We collaborate with local communities, volunteers, and partner
+            organizations to design culturally appropriate, transparent, and
+            sustainable programs.
+        </p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-seedling icon"></i>
+        <h3>Our Approach</h3>
+        <p>
+            Our interventions combine immediate humanitarian assistance with
+            long-term development strategies that empower communities to rebuild
+            their lives with dignity and hope.
+        </p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-chart-line icon"></i>
+        <h3>Our Impact</h3>
+        <p>
+            Through evidence-based decision-making and community participation,
+            we ensure measurable, accountable, and lasting impact across all
+            our programs.
+        </p>
+    </div>
+
+</section>
+
+</main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>© 2026 Sun Ray Foundation. All Rights Reserved.</p>
+        <div class="socials">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+        </div>
+    </footer>
+
+                <script>
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+        </script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate | Sun Ray Foundation</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <nav class="navbar">
+
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <img src="images/srf_logo.jpeg" alt="Sun Ray Foundation">
+            <span>Sun Ray Foundation</span>
+        </a>
+
+        <!-- Hamburger Menu (Mobile Only) -->
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="mission.html">Mission & Vision</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="donate.html" class="donate-btn">Donate</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+
+<!-- ================= INTRO ================= -->
+<section class="about donate-intro">
+    <h2>Support Our Mission</h2>
+    <p>
+        Your donation helps Sun Ray Foundation transform lives through education,
+        protection, food security, and peace-building initiatives.
+    </p>
+</section>
+
+<!-- ================= DONATION CARDS ================= -->
+<section class="highlights vertical-layout donate-layout">
+
+    <!-- BANK DETAILS -->
+    <div class="card">
+        <i class="fas fa-university icon"></i>
+        <h3>Bank Transfer</h3>
+        <p><strong>Account Name:</strong> Sun Ray Foundation</p>
+        <p><strong>Account Number:</strong> XXXXXXXXXX</p>
+        <p><strong>Bank Name:</strong> ABC Bank</p>
+        <p><strong>IFSC Code:</strong> ABCD0123456</p>
+    </div>
+
+    <!-- UPI -->
+    <div class="card">
+        <i class="fas fa-qrcode icon"></i>
+        <h3>UPI Donation</h3>
+        <p>
+            You can donate instantly using UPI:
+        </p>
+        <p class="upi-id">sunrayfoundation@upi</p>
+    </div>
+
+    <!-- WHY DONATE -->
+    <div class="card">
+        <i class="fas fa-hand-holding-heart icon"></i>
+        <h3>Why Donate?</h3>
+        <p> Transparent fund utilization</p>
+        <p> Community-driven programs</p>
+        <p> Measurable humanitarian impact</p>
+        <p> Long-term sustainable development</p>
+    </div>
+
+
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>© 2026 Sun Ray Foundation. All Rights Reserved.</p>
+    <div class="socials">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+    </div>
+</footer>
+        <script>
+    function toggleMenu() {
+        document.querySelector('.nav-links').classList.toggle('active');
+    }
+    </script>
+
+</body>
+</html>
